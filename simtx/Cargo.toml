@@ -1,0 +1,11 @@
+[package]
+name = "simtx"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = {version = "4.5.52", features = ["derive"]}
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+solana-sdk = "3.0.0"
